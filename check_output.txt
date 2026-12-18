@@ -1,0 +1,17 @@
+$ python3 -IBS submission/check.py
+appendix: all integer products of E, F, G pass
+support, autocorrelations, commutation: odd v from 3 through 63 pass
+d type branches max-entry-errors: unitary Gram Choi
+3 sym 6 1.11e-16 2.22e-16 2.78e-17
+3 skew 6 1.11e-16 2.22e-16 2.78e-17
+7 sym 28 2.22e-16 8.88e-16 2.78e-17
+7 skew 28 1.11e-16 8.88e-16 2.78e-17
+15 sym 120 2.22e-16 7.77e-16 2.78e-17
+15 skew 120 2.22e-16 1.78e-15 1.39e-17
+
+$ python3 -IBS submission/exact.py
+verified d = 255 edges = 32385 unitaries = 32640
+rejected altered sign
+rejected altered profile
+rejected altered pair
+
